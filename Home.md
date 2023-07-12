@@ -15,7 +15,11 @@ to the open-flow wiki! Welcome to the open-flow wiki! Welcome to the open-flow w
 Welcome to the open-flow wiki! Welcome to the open-flow wiki! Welcome to the open-flow wiki! Welcome to the open-flow wiki! Welcome to the open-flow wiki! Welcome to the open-flow wiki! Welcome to the open-flow wiki! Welcome to the open-flow wiki! Welcome to the open-flow wiki! Welcome to the open-flow wiki!  
 ___
 
-Now here. Welcome to the open-flow wiki! Welcome to the open-flow wiki! Welcome to the open-flow wiki! Welcome to the open-flow wiki! Welcome to the open-flow wiki! Welcome to the open-flow wiki! Welcome to the open-flow wiki! Welcome to the open-flow wiki! Welcome to the open-flow wiki! Welcome to the open-flow wiki! Welcome to the open-flow wiki! 
+Now here. Welcome to the open-flow wiki! Welcome to the open-flow wiki! Welcome to the open-flow wiki! Welcome to the open-flow wiki! Welcome to the open-flow wiki! Welcome to the open-flow wiki! 
+
+This sentence uses `$` delimiters to show math inline:  $\sqrt{3x-1}+(1+x)^2$
+
+Welcome to the open-flow wiki! Welcome to the open-flow wiki! Welcome to the open-flow wiki! Welcome to the open-flow wiki! Welcome to the open-flow wiki! 
 
 - [x] #739
 - [ ] https://github.com/octo-org/octo-repo/issues/740
