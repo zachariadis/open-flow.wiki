@@ -15,10 +15,22 @@ ___
 
 Now here. Welcome to the open-flow wiki! Welcome to the open-flow wiki! Welcome to the open-flow wiki! Welcome to the open-flow wiki! Welcome to the open-flow wiki! Welcome to the open-flow wiki! Welcome to the open-flow wiki! Welcome to the open-flow wiki! Welcome to the open-flow wiki! Welcome to the open-flow wiki! Welcome to the open-flow wiki! Welcome to the open-flow wiki! Welcome to the open-flow wiki! Welcome to the open-flow wiki! Welcome to the open-flow wiki! Welcome to the open-flow wiki! Welcome to the open-flow wiki! Welcome to the open-flow wiki! Welcome to the open-flow wiki! Welcome to the open-flow wiki!
 
-    Welcome to the open-flow wiki! Welcome to the open-flow wiki! Welcome to the open-flow wiki! Welcome to the open-flow wiki! Welcome to the open-flow wiki! Welcome to the open-flow wiki! Welcome to the open-flow wiki! Welcome to the open-flow wiki! Welcome to the open-flow wiki! Welcome to the open-flow wiki!  
+```
+Welcome to the open-flow wiki! Welcome to the open-flow wiki! Welcome to the open-flow wiki! Welcome to the open-flow wiki! Welcome to the open-flow wiki! Welcome to the open-flow wiki! Welcome to the open-flow wiki! Welcome to the open-flow wiki! Welcome to the open-flow wiki! Welcome to the open-flow wiki!
+```  
 
 ##### Welcome to the open-flow wiki! Welcome to the open
 
-> come to the open-flow wiki! Welcome to the open-flow wiki! Welcome to the open-flow wiki! Welcome to the open-flow wiki! Welcome to the open-flow wiki! Welcome to the open-flow wiki! Welcome to the open-flow wiki! Welcome to the open-flow wiki! Welcome to the open-flow wiki! Welcome to the open-flow wiki! Welcome to the open-flow wiki! Welcome to the open-flow wiki! Welcome to the open-flow wiki! Welcome to the open-flow wiki! Welcome to the open-flow wiki! 
+> come to the open-flow wiki! Welcome to the open-flow wiki! Welcome to the open-flow wiki! Welcome to the open-flow wiki! Welcome to the open-flow wiki! Welcome to the open-flow wiki! 
+
+```mermaid
+graph TD;
+    D[Some basic-start-from here]--> |text| B;
+    A-->C;
+    B-->D;
+    C-->D;
+```
+
+Welcome to the open-flow wiki! Welcome to the open-flow wiki! Welcome to the open-flow wiki! Welcome to the open-flow wiki! Welcome to the open-flow wiki! Welcome to the open-flow wiki! Welcome to the open-flow wiki! Welcome to the open-flow wiki! Welcome to the open-flow wiki! 
 
 [Welcome to the open-flow wiki](www.bbc.co.uk)
