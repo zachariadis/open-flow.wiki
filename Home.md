@@ -26,6 +26,11 @@ Welcome to the open-flow wiki! Welcome to the open-flow wiki! Welcome to the ope
 ```
 Welcome to the open-flow wiki! Welcome to the open-flow wiki! Welcome to the open-flow wiki! Welcome to the open-flow wiki! Welcome to the open-flow wiki! Welcome to the open-flow wiki! Welcome to the open-flow wiki! Welcome to the open-flow wiki! Welcome to the open-flow wiki! Welcome to the open-flow wiki!
 ```  
+```ruby
+require 'redcarpet'
+markdown = Redcarpet.new("Hello World!")
+puts markdown.to_html
+```
 
 ##### Welcome to the open-flow wiki! Welcome to the open
 
