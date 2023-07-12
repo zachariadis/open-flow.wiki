@@ -1,3 +1,3 @@
-main thing
-another thing
-something new
+- main thing
+- another thing
+- something new
