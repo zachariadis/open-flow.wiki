@@ -10,6 +10,8 @@ to the open-flow wiki! Welcome to the open-flow wiki! Welcome to the open-flow w
 
 to the open-flow wiki! Welcome to the open-flow wiki! Welcome to the open-flow wiki! Welcome to the open-flow wiki! Welcome to the open-flow wiki! Welcome to the open-flow wiki! Welcome to the open-flow wiki! Welcome to the open-flow wiki! Welcome to the open-flow wiki!  
 
+![histogram-example-2](https://github.com/zachariadis/open-flow/assets/13589065/fdb88586-d913-4da4-b374-ce46537d5439)
+
 Welcome to the open-flow wiki! Welcome to the open-flow wiki! Welcome to the open-flow wiki! Welcome to the open-flow wiki! Welcome to the open-flow wiki! Welcome to the open-flow wiki! Welcome to the open-flow wiki! Welcome to the open-flow wiki! Welcome to the open-flow wiki! Welcome to the open-flow wiki!  
 ___
 
